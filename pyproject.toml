@@ -1,6 +1,6 @@
 # Project metadata (PEP 621) ===============================================
 [project]
-name = "FAST-OAD-core"
+name = "aircraft-design-eu"
 description = "FAST-OAD is a framework for performing rapid Overall Aircraft Design"
 readme = "README.md"
 license = { text = "GPL-3.0-only" }
